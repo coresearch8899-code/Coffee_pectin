@@ -1,0 +1,6 @@
+figures/
+tables/
+results.json
+calculation_log.txt
+__pycache__/
+.venv/
